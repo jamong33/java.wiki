@@ -1,13 +1,13 @@
 Welcome to the java wiki!
 
-##제목
+# 제목
 
 본문
 
-*리스트
-*리스트
+* 리스트
+* 리스트
 
->인용문
+> 인용문
 
 ```
 public class HelloWorld {
